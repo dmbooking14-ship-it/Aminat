@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aminat Ibrahim's Natural Delights - Pure Goodness</title>
+    <link rel="icon" href="logo.jpg" type="image/jpeg" />
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #FCF9F5;
+            color: #2D2D2D;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== BUTTONS ===== */
+        .btn-primary {
+            display: inline-block;
+            background: #C8A96E;
+            color: #fff;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 14px 32px;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 0.3px;
+            box-shadow: 0 4px 15px rgba(200, 169, 110, 0.35);
+        }
+
+        .btn-primary:hover {
+            background: #B8963E;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(200, 169, 110, 0.45);
+        }
+
+        .btn-primary i {
+            margin-right: 8px;
+        }
+
+        .btn-secondary {
+            display: inline-block;
+            background: transparent;
+            color: #2D2D2D;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 14px 32px;
+            border-radius: 50px;
+            border: 2px solid #C8A96E;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: #C8A96E;
+            color: #fff;
+        }
+
+        /* ===== WHATSAPP FLOATING BUTTON ===== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 999;
+            background: #25D366;
+            color: #fff;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.45);
+            transition: all 0.3s ease;
+            animation: pulse-whatsapp 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.08);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+        }
+
+        @keyframes pulse-whatsapp {
+            0%, 100% { box-shadow: 0 4px 20px rgba(37, 211, 102, 0.45); }
+            50% { box-shadow: 0 4px 35px rgba(37, 211, 102, 0.7); }
+        }
+
+        /* ===== HEADER / NAV ===== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(252, 249, 245, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            padding: 12px 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(200, 169, 110, 0.15);
+        }
+
+        .header .container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            height: 42px;
+            width: auto;
+            border-radius: 8px;
+        }
+
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: #2D2D2D;
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            display: block;
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+            font-size: 0.6rem;
+            color: #C8A96E;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-actions a {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #2D2D2D;
+            padding: 6px 14px;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-actions .call-btn {
+            background: #C8A96E;
+            color: #fff;
+        }
+
+        .nav-actions .call-btn:hover {
+            background: #B8963E;
+        }
+
+        .nav-actions .menu-toggle {
+            font-size: 1.3rem;
+            cursor: pointer;
+            color: #2D2D2D;
+            display: none;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            padding-top: 80px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(252, 249, 245, 0.1) 0%, rgba(252, 249, 245, 0.7) 70%, #FCF9F5 100%);
+            z-index: 1;
+        }
+
+        .hero-image {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+            padding-top: 40px;
+            padding-bottom: 60px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(200, 169, 110, 0.15);
+            color: #C8A96E;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 6px 16px;
+            border-radius: 50px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            line-height: 1.2;
+            color: #2D2D2D;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 .highlight {
+            color: #C8A96E;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            color: #5A5A5A;
+            margin-bottom: 28px;
+            max-width: 400px;
+            font-weight: 400;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        /* ===== SECTION TITLES ===== */
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2D2D2D;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 32px;
+        }
+
+        .section-divider {
+            width: 50px;
+            height: 3px;
+            background: #C8A96E;
+            margin: 0 auto 24px;
+            border-radius: 4px;
+        }
+
+        /* ===== ABOUT SECTION ===== */
+        .about {
+            padding: 60px 0;
+            background: #fff;
+        }
+
+        .about-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .about-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 35px rgba(0,0,0,0.08);
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+        }
+
+        .about-text h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .about-text p {
+            color: #5A5A5A;
+            font-size: 0.95rem;
+            margin-bottom: 16px;
+        }
+
+        .about-text .signature {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            color: #C8A96E;
+            font-style: italic;
+        }
+
+        /* ===== PRODUCTS SECTION ===== */
+        .products {
+            padding: 60px 0;
+            background: #FCF9F5;
+        }
+
+        .product-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .product-card {
+            background: #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 35px rgba(0,0,0,0.1);
+        }
+
+        .product-card-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .product-card-body {
+            padding: 20px 22px 24px;
+        }
+
+        .product-card-body .product-tag {
+            display: inline-block;
+            background: rgba(200, 169, 110, 0.12);
+            color: #C8A96E;
+            font-size: 0.6rem;
+            font-weight: 600;
+            padding: 3px 12px;
+            border-radius: 30px;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 8px;
+        }
+
+        .product-card-body h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            margin-bottom: 6px;
+        }
+
+        .product-card-body p {
+            color: #5A5A5A;
+            font-size: 0.9rem;
+            margin-bottom: 14px;
+        }
+
+        .product-card-body .product-cta {
+            color: #C8A96E;
+            font-weight: 600;
+            font-size: 0.85rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: all 0.3s ease;
+        }
+
+        .product-card-body .product-cta:hover {
+            gap: 12px;
+        }
+
+        /* ===== KID COACHING ===== */
+        .kid-coaching {
+            padding: 60px 0;
+            background: #fff;
+        }
+
+        .kid-coaching .kid-card {
+            background: #F8F4EE;
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        .kid-coaching .kid-card img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .kid-coaching .kid-card-body {
+            padding: 28px 24px 32px;
+            text-align: center;
+        }
+
+        .kid-coaching .kid-card-body h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            margin-bottom: 8px;
+        }
+
+        .kid-coaching .kid-card-body p {
+            color: #5A5A5A;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .kid-coaching .kid-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .kid-coaching .kid-tags span {
+            background: rgba(200, 169, 110, 0.12);
+            color: #2D2D2D;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 500;
+        }
+
+        /* ===== WHOLESALE / EVENTS ===== */
+        .wholesale {
+            padding: 60px 0;
+            background: #FCF9F5;
+        }
+
+        .wholesale-card {
+            background: #fff;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.06);
+        }
+
+        .wholesale-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .wholesale-card-body {
+            padding: 28px 24px 32px;
+            text-align: center;
+        }
+
+        .wholesale-card-body h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+        }
+
+        .wholesale-card-body p {
+            color: #5A5A5A;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .wholesale-card-body .wholesale-icons {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .wholesale-card-body .wholesale-icons .icon-item {
+            text-align: center;
+            font-size: 0.8rem;
+            color: #5A5A5A;
+        }
+
+        .wholesale-card-body .wholesale-icons .icon-item i {
+            font-size: 1.5rem;
+            color: #C8A96E;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        /* ===== CONTACT SECTION ===== */
+        .contact {
+            padding: 60px 0;
+            background: #fff;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 20px;
+            background: #F8F4EE;
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-item:hover {
+            background: #F0EAE0;
+        }
+
+        .contact-item .icon-circle {
+            width: 44px;
+            height: 44px;
+            background: #C8A96E;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+
+        .contact-item .contact-text {
+            flex: 1;
+        }
+
+        .contact-item .contact-text .label {
+            font-size: 0.7rem;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        .contact-item .contact-text .value {
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .contact-item .contact-text .value a {
+            color: #2D2D2D;
+        }
+
+        .contact-item .contact-text .value a:hover {
+            color: #C8A96E;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-top: 8px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 220px;
+            border: none;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            padding: 32px 0;
+            background: #2D2D2D;
+            color: #aaa;
+            text-align: center;
+        }
+
+        .footer .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: #fff;
+            margin-bottom: 6px;
+        }
+
+        .footer .footer-logo span {
+            color: #C8A96E;
+        }
+
+        .footer p {
+            font-size: 0.8rem;
+        }
+
+        .footer .footer-social {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin: 16px 0 12px;
+        }
+
+        .footer .footer-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #aaa;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .footer .footer-social a:hover {
+            background: #C8A96E;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        /* Tablet+ */
+        @media (min-width: 768px) {
+            .container {
+                max-width: 720px;
+                padding: 0 32px;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .product-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 24px;
+            }
+
+            .about-grid {
+                flex-direction: row;
+                align-items: center;
+                gap: 40px;
+            }
+
+            .about-grid .about-image {
+                flex: 1;
+            }
+
+            .about-grid .about-text {
+                flex: 1;
+            }
+
+            .about-image img {
+                height: 320px;
+            }
+
+            .contact-info {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+
+            .map-container iframe {
+                height: 280px;
+            }
+        }
+
+        /* Desktop */
+        @media (min-width: 1024px) {
+            .container {
+                max-width: 1000px;
+                padding: 0 40px;
+            }
+
+            .hero {
+                min-height: 90vh;
+            }
+
+            .hero h1 {
+                font-size: 3.8rem;
+                max-width: 600px;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+                max-width: 480px;
+            }
+
+            .product-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 30px;
+            }
+
+            .product-card-image {
+                height: 280px;
+            }
+
+            .kid-coaching .kid-card {
+                display: flex;
+                align-items: center;
+            }
+
+            .kid-coaching .kid-card img {
+                width: 50%;
+                height: 320px;
+            }
+
+            .kid-coaching .kid-card-body {
+                width: 50%;
+                padding: 40px;
+            }
+
+            .wholesale-card {
+                display: flex;
+                align-items: center;
+            }
+
+            .wholesale-card img {
+                width: 50%;
+                height: 280px;
+            }
+
+            .wholesale-card-body {
+                width: 50%;
+                padding: 40px;
+            }
+        }
+
+        /* Large Desktop */
+        @media (min-width: 1280px) {
+            .container {
+                max-width: 1200px;
+            }
+
+            .hero h1 {
+                font-size: 4.2rem;
+            }
+        }
+
+        /* Mobile First - Touch Optimizations */
+        @media (max-width: 767px) {
+            .btn-primary, .btn-secondary {
+                padding: 16px 28px;
+                font-size: 0.9rem;
+                width: 100%;
+                text-align: center;
+                justify-content: center;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .hero-buttons .btn-secondary {
+                background: #fff;
+                border-color: #ddd;
+            }
+
+            .whatsapp-float {
+                width: 56px;
+                height: 56px;
+                font-size: 1.6rem;
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .nav-actions .call-btn {
+                padding: 8px 16px;
+                font-size: 0.75rem;
+            }
+
+            .nav-actions .menu-toggle {
+                display: block;
+            }
+
+            .logo img {
+                height: 36px;
+            }
+
+            .logo-text {
+                font-size: 0.8rem;
+            }
+
+            .logo-text span {
+                font-size: 0.5rem;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+        }
+
+        /* Extra Small */
+        @media (max-width: 380px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .logo-text {
+                display: none;
+            }
+
+            .product-card-image {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
+    <a href="https://wa.me/2347062922980" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.jpg" alt="Aminat Ibrahim's Natural Delights Logo" />
+                <div class="logo-text">
+                    Aminat Ibrahim's
+                    <span>Natural Delights</span>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <a href="tel:07062922980" class="call-btn">
+                    <i class="fas fa-phone"></i> Call
+                </a>
+                <span class="menu-toggle"><i class="fas fa-bars"></i></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <img src="hero-banner.jpg" alt="Natural Delights Products" class="hero-image" />
+        <div class="container">
+            <span class="hero-badge"><i class="fas fa-leaf"></i> 100% Natural</span>
+            <h1>Pure Goodness,<br /><span class="highlight">Straight from Nature</span> to You!</h1>
+            <p>Rich, creamy, and packed with energy. 100% natural, no additives.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn-primary"><i class="fas fa-shopping-bag"></i> Explore Products</a>
+                <a href="tel:07062922980" class="btn-secondary"><i class="fas fa-phone"></i> Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="aminat.jpg" alt="Aminat Ibrahim - Founder" />
+                </div>
+                <div class="about-text">
+                    <span class="hero-badge" style="margin-bottom:8px;"><i class="fas fa-heart"></i> Our Story</span>
+                    <h3>Nature's Finest, Crafted with Love</h3>
+                    <p>
+                        At <strong>Aminat Ibrahim's Natural Delights</strong>, we believe that nature provides
+                        the best nutrition. Our products are crafted with care, using only the finest
+                        natural ingredients — straight from the hive, the farm, and our kitchen to you.
+                    </p>
+                    <p>
+                        No additives. No preservatives. Just <strong>pure goodness</strong> in every sip and bite.
+                    </p>
+                    <div class="signature">— Aminat Ibrahim</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRODUCTS SECTION ===== -->
+    <section class="products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our <span style="color:#C8A96E;">Natural</span> Range</h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Pure, wholesome, and delicious — straight from nature.</p>
+
+            <div class="product-grid">
+
+                <!-- Tiger Nut Drink -->
+                <div class="product-card">
+                    <img src="tigernut-drink.png" alt="Natural Tiger Nut Drink" class="product-card-image" />
+                    <div class="product-card-body">
+                        <span class="product-tag"><i class="fas fa-seedling"></i> Energy Boost</span>
+                        <h4>Natural Tiger Nut Drink</h4>
+                        <p>Rich, creamy, and packed with energy. A delicious plant-based drink.</p>
+                        <a href="tel:07062922980" class="product-cta">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pure Honey -->
+                <div class="product-card">
+                    <img src="honey.png" alt="Pure Honey" class="product-card-image" />
+                    <div class="product-card-body">
+                        <span class="product-tag"><i class="fas fa-heart"></i> 100% Pure</span>
+                        <h4>Pure Honey</h4>
+                        <p>100% natural, no additives, straight from the hive to your table.</p>
+                        <a href="tel:07062922980" class="product-cta">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Zobo Drink -->
+                <div class="product-card">
+                    <img src="zobo-drink.png" alt="Refreshing Zobo" class="product-card-image" />
+                    <div class="product-card-body">
+                        <span class="product-tag"><i class="fas fa-gem"></i> Refreshing</span>
+                        <h4>Refreshing Zobo</h4>
+                        <p>Bursting with flavor and health benefits. A classic African delight.</p>
+                        <a href="tel:07062922980" class="product-cta">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Fresh Yoghurt -->
+                <div class="product-card">
+                    <img src="yoghurt.jpg" alt="Fresh Yoghurt" class="product-card-image" />
+                    <div class="product-card-body">
+                        <span class="product-tag"><i class="fas fa-star"></i> Creamy & Smooth</span>
+                        <h4>Fresh Yoghurt</h4>
+                        <p>Smooth, delicious, and nourishing. Made fresh daily with love.</p>
+                        <a href="tel:07062922980" class="product-cta">
+                            Order Now <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== KID COACHING SECTION ===== -->
+    <section class="kid-coaching" id="kidcoaching">
+        <div class="container">
+            <h2 class="section-title">Kid <span style="color:#C8A96E;">Coaching</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">Inspiring young minds to grow with confidence and skills.</p>
+
+            <div class="kid-card">
+                <img src="kid-coaching.png" alt="Kid Coaching - Inspiring Young Minds" />
+                <div class="kid-card-body">
+                    <h3>Inspiring Young Minds</h3>
+                    <p>
+                        Our <strong>Kid Coaching</strong> program helps children develop essential life skills
+                        in a fun, nurturing, and supportive environment.
+                    </p>
+                    <div class="kid-tags">
+                        <span><i class="fas fa-brain"></i> Confidence</span>
+                        <span><i class="fas fa-pencil-alt"></i> Creativity</span>
+                        <span><i class="fas fa-users"></i> Teamwork</span>
+                        <span><i class="fas fa-star"></i> Leadership</span>
+                    </div>
+                    <a href="tel:07062922980" class="btn-primary"><i class="fas fa-child"></i> Enroll Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHOLESALE SECTION ===== -->
+    <section class="wholesale" id="wholesale">
+        <div class="container">
+            <h2 class="section-title">Wholesale &amp; <span style="color:#C8A96E;">Events</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">We sell in wholesale &amp; retail. Home delivery available.</p>
+
+            <div class="wholesale-card">
+                <img src="events-catering.png" alt="Wholesale and Events Catering" />
+                <div class="wholesale-card-body">
+                    <h3>Supply for Homes, Shops &amp; Occasions</h3>
+                    <p>
+                        Whether you're planning a wedding, birthday, or corporate event — we've got you covered.
+                        Call us for your events!
+                    </p>
+                    <div class="wholesale-icons">
+                        <div class="icon-item">
+                            <i class="fas fa-truck"></i>
+                            Home Delivery
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-store"></i>
+                            Wholesale & Retail
+                        </div>
+                        <div class="icon-item">
+                            <i class="fas fa-calendar-check"></i>
+                            Event Catering
+                        </div>
+                    </div>
+                    <a href="tel:07062922980" class="btn-primary"><i class="fas fa-phone"></i> Call for Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get in <span style="color:#C8A96E;">Touch</span></h2>
+            <div class="section-divider"></div>
+            <p class="section-subtitle">We'd love to hear from you. Reach out to us today!</p>
+
+            <div class="contact-info">
+                <!-- Phone 1 -->
+                <a href="tel:07062922980" class="contact-item">
+                    <div class="icon-circle"><i class="fas fa-phone"></i></div>
+                    <div class="contact-text">
+                        <div class="label">Call Us</div>
+                        <div class="value">070 6292 2980</div>
+                    </div>
+                    <i class="fas fa-chevron-right" style="color:#C8A96E;"></i>
+                </a>
+
+                <!-- Phone 2 -->
+                <a href="tel:07053816541" class="contact-item">
+                    <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                    <div class="contact-text">
+                        <div class="label">Alternative</div>
+                        <div class="value">070 5381 6541</div>
+                    </div>
+                    <i class="fas fa-chevron-right" style="color:#C8A96E;"></i>
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/2347062922980" target="_blank" class="contact-item">
+                    <div class="icon-circle" style="background:#25D366;"><i class="fab fa-whatsapp"></i></div>
+                    <div class="contact-text">
+                        <div class="label">WhatsApp</div>
+                        <div class="value">070 6292 2980</div>
+                    </div>
+                    <i class="fas fa-chevron-right" style="color:#25D366;"></i>
+                </a>
+
+                <!-- Location -->
+                <div class="contact-item">
+                    <div class="icon-circle" style="background:#2D2D2D;"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="contact-text">
+                        <div class="label">Location</div>
+                        <div class="value">Block F, Apartment L2, Navy Barracks, Mobile Road</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.0!2d3.0!3d6.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwMDAnMDAuMCJOIDPCsDAwJzAwLjAiRQ!5e0!3m2!1sen!2sng!4v1234567890" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-logo">
+                Aminat Ibrahim's <span>Natural Delights</span>
+            </div>
+            <p style="font-size:0.75rem; color:#888; margin-bottom:12px;">
+                Pure Goodness, Straight from Nature to You.
+            </p>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                <a href="https://wa.me/2347062922980" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; 2026 Aminat Ibrahim's Natural Delights. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ===== JAVASCRIPT ===== -->
+    <script>
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Mobile menu toggle (placeholder)
+        document.querySelector('.menu-toggle')?.addEventListener('click', function() {
+            // You can expand this to a full mobile menu later
+            alert('📞 Call us: 070 6292 2980 or tap the WhatsApp button!');
+        });
+
+        // Lazy load images (optional enhancement)
+        document.querySelectorAll('img').forEach(img => {
+            img.loading = 'lazy';
+        });
+
+        // Add a subtle animation on scroll (optional)
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.product-card, .kid-card, .wholesale-card, .about-grid').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.7s ease, transform 0.7s ease';
+            observer.observe(el);
+        });
+
+        // Trigger initial load for visible elements
+        setTimeout(() => {
+            document.querySelectorAll('.product-card, .kid-card, .wholesale-card, .about-grid').forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }
+            });
+        }, 200);
+    </script>
+
+</body>
+</html>
